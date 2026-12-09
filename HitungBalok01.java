@@ -6,7 +6,6 @@ public class HitungBalok01 {
         int Luas = pjg * lb;
         return Luas;
     }
-
     static int hitungVolume(int tinggi, int a, int b) {
         int volume = hitungLuas(a, b) * tinggi;
         return volume;
